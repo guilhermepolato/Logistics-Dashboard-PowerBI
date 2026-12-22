@@ -41,7 +41,7 @@ Todas as métricas e indicadores foram desenvolvidos utilizando **DAX (Data Anal
 
 ---
 
-## 📷 Dashboard Desenvolvidos
+## 📷 Dashboard Desenvolvido
 
 ![Dashboard](imagem1.png)
 
