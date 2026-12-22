@@ -81,7 +81,10 @@ Entre as medidas desenvolvidas estão:
 - Acompanhamento da evolução das operações logísticas ao longo do tempo.
 - Apoio à identificação de oportunidades para melhoria da eficiência operacional.
 
-
 ## 👨‍💻 Autor
 
 **Guilherme Polato**
+
+Analista de Sistemas | Power BI | SQL | Python | Business Intelligence | Análise de Dados
+
+Projeto desenvolvido como parte do meu portfólio profissional, demonstrando aplicação de análise de dados para geração de insights e apoio à tomada de decisão.
